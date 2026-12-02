@@ -1,7 +1,7 @@
-#C++ Practice
-##This repository contains my C++ programming exercises and projects while studying BSIT.
+# C++ Practice
+## This repository contains my C++ programming exercises and projects while studying BSIT.
 
-###Current Projects
+### Current Projects
 Hello World Program
 Grade Calculator
 Array Exercises
